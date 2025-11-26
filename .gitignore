@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.env
+*.env
+
+# Virtual environments
+.venv/
+venv/
+.env_skl113/
+
+# Node / React
+node_modules/
+.dist/
+build/
+.vite/
+
+# Logs
+*.log
+logs/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Backend artifacts
+*.pickle
+*.pkl
+model_outputs/
+
+# Environment-specific
+.env.local
+.env.development
+.env.production
+
+# FastAPI
+__pycache__/
+
+# Data files
+*.csv
+
+# Misc
+*.bak
+*.tmp
